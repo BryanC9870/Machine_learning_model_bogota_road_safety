@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (large / raw data)
+data/*.csv
+data/*.xlsx
+data/*.xls
+data/*.json
+data/*.parquet
+data/*.db
+data/*.sqlite
+data/*.zip
+data/*.gz
+data/*.tar
+
+# Generated outputs / exports
+!documents/**/*.html
+
+# Reports and generated PDFs
+*.pdf
+*.log
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Secrets / credentials
+.env
+*.pem
+secrets.json
+credentials.json
+
+
+/documents
